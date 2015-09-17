@@ -1,5 +1,5 @@
-=Welcome to the ClassRepo wiki!=
-==by Denny Brown==
+Welcome to the ClassRepo wiki!
+by Denny Brown
 
 1. Step one
 2. Step two
